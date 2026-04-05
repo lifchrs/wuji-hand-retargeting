@@ -1,0 +1,15 @@
+retargeting:
+  type: DexPilot
+  urdf_path: wuji_hand/urdf/right.urdf
+
+  wrist_link_name: "right_palm_link"
+  finger_tip_link_names:
+    - "right_finger1_tip_link"
+    - "right_finger2_tip_link"
+    - "right_finger3_tip_link"
+    - "right_finger4_tip_link"
+    - "right_finger5_tip_link"
+
+  scaling_factor: 1.0
+
+  low_pass_alpha: 1.0

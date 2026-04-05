@@ -1,0 +1,22 @@
+retargeting:
+  type: position
+  urdf_path: wuji_hand/urdf/left.urdf
+
+  target_joint_names: null
+  target_link_names:
+    # Fingertips (OpenPose indices 4, 8, 12, 16, 20)
+    - "left_finger1_tip_link"
+    - "left_finger2_tip_link"
+    - "left_finger3_tip_link"
+    - "left_finger4_tip_link"
+    - "left_finger5_tip_link"
+    # Mid-finger links — link3 is PIP equivalent (OpenPose indices 2, 6, 10, 14, 18)
+    - "left_finger1_link3"
+    - "left_finger2_link3"
+    - "left_finger3_link3"
+    - "left_finger4_link3"
+    - "left_finger5_link3"
+
+  target_link_human_indices: [4, 8, 12, 16, 20, 2, 6, 10, 14, 18]
+  add_dummy_free_joint: true
+  low_pass_alpha: 1

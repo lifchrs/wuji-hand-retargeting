@@ -1,0 +1,40 @@
+retargeting:
+  type: vector
+  urdf_path: wuji_hand/urdf/right.urdf
+
+  # Vector retargeting: match direction from wrist to each fingertip + mid-finger
+  # Origin links: all from palm (wrist equivalent)
+  target_origin_link_names:
+    - "right_palm_link"
+    - "right_palm_link"
+    - "right_palm_link"
+    - "right_palm_link"
+    - "right_palm_link"
+    - "right_palm_link"
+    - "right_palm_link"
+    - "right_palm_link"
+    - "right_palm_link"
+    - "right_palm_link"
+
+  # Task links: fingertips + mid-finger (link3 = PIP equivalent)
+  target_task_link_names:
+    - "right_finger1_tip_link"
+    - "right_finger2_tip_link"
+    - "right_finger3_tip_link"
+    - "right_finger4_tip_link"
+    - "right_finger5_tip_link"
+    - "right_finger1_link3"
+    - "right_finger2_link3"
+    - "right_finger3_link3"
+    - "right_finger4_link3"
+    - "right_finger5_link3"
+
+  scaling_factor: 1.0
+
+  # Human indices: [[origin_indices], [task_indices]] into OpenPose 21-joint array
+  # Origin = wrist (0) for all, Task = tips (4,8,12,16,20) + mids (2,6,10,14,18)
+  target_link_human_indices:
+    - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    - [4, 8, 12, 16, 20, 2, 6, 10, 14, 18]
+
+  low_pass_alpha: 1.0
